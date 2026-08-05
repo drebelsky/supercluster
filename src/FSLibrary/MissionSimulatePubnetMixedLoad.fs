@@ -54,9 +54,8 @@ let simulatePubnetMixedLoad (baseContext: MissionContext) =
     let numLoadGenerators = 20
     let loadGenerators = List.take (min numLoadGenerators (List.length nonTier1)) nonTier1
 
-    // Transactions per second. ~1050 per ledger. ~200 payment TPS and ~10
-    // invoke TPS.
-    let txrate = 210
+    // Transactions per second. ~200 payment TPS and ~36 invoke TPS.
+    let txrate = 236
 
     let loadGen =
         { LoadGen.GetDefault() with
