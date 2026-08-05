@@ -46,39 +46,48 @@ let pubnetApplyWeight =
 
 // NOTE: This distribution has been trimmed. See module-level comment for more
 // info.
-let pubnetInstructions = [ (2000000, 1000) ]
+let pubnetInstructions =
+    [ (2151881, 929)
+      (6098743, 48)
+      (10045606, 7)
+      (13992468, 7)
+      (17939330, 3)
+      (21886193, 3)
+      (25833055, 1)
+      (29779917, 1) ]
 
 // NOTE: This distribution has been trimmed. See module-level comment for more
 // info.
-let pubnetTotalKiloBytes = [ (2, 1000) ]
+let pubnetTotalKiloBytes = [ (1, 763); (2, 222); (3, 1); (4, 9); (6, 1); (7, 1); (8, 1); (13, 1); (28, 1) ]
 
-let pubnetTxSizeBytes =
-    [ (484, 105)
-      (876, 43)
-      (1268, 76)
-      (1660, 261)
-      (2052, 255)
-      (2444, 204)
-      (2836, 33)
-      (3228, 18)
-      (3620, 2)
-      (4012, 3) ]
+let pubnetTxSizeBytes = [ (947, 941); (2257, 51); (3566, 7); (4876, 1) ]
 
 // Temporary default until the next time distributions are updated: 0 means we
 // won't add any additional padding
-let pubnetByteCounts = [ (0, 1) ]
+let pubnetByteCounts =
+    [ (803, 950)
+      (2081, 30)
+      (3359, 1)
+      (4636, 2)
+      (5914, 7)
+      (7192, 1)
+      (9748, 2)
+      (13581, 4)
+      (14859, 2)
+      (16137, 1) ]
 
 let pubnetWasmBytes =
-    [ (3333, 296)
-      (9512, 202)
-      (15691, 116)
-      (21870, 163)
-      (28049, 77)
-      (34228, 94)
-      (40407, 26)
-      (46586, 13)
-      (52765, 9)
-      (58944, 4) ]
+    [ (6972, 568)
+      (17760, 200)
+      (28549, 65)
+      (39337, 19)
+      (50126, 58)
+      (60914, 6)
+      (93279, 19)
+      (104067, 19)
+      (114856, 13)
+      (125644, 32) ]
+
 
 // NOTE: This distribution has been trimmed. See module-level comment for more
 // info.
@@ -87,8 +96,18 @@ let pubnetWasmBytes =
 // problem in which loadgen rounds the size of each data entry up (from 0kb to
 // 1kb) and underestimates the resources required for the write. This will be
 // fixed as part of stellar-core issue #4231.
-let pubnetDataEntries = [ (1, 667); (2, 333) ]
+let pubnetDataEntries =
+    [ (0, 85)
+      (1, 69)
+      (2, 2)
+      (3, 639)
+      (4, 82)
+      (5, 117)
+      (6, 1)
+      (7, 2)
+      (10, 1)
+      (11, 2) ]
 
-let pubnetPayWeight = 95
-let pubnetInvokeWeight = 5
+let pubnetPayWeight = 85
+let pubnetInvokeWeight = 15
 let pubnetUploadWeight = 0
