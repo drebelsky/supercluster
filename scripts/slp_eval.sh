@@ -10,9 +10,12 @@
 # The benchmark setup and how to read the result are documented in
 # scripts/base.sh, which holds the shared implementation.
 
+set -x
+
 . "$(dirname "$0")/base.sh"
 
 NETWORK_SIZE_LIMIT=277
+SIMULATE_APPLY_BUDGET_MS=300
 PUBNET_DATA_FILE="public-network-data-2026-06-03-trimmed-located.json"
 
 usage() {
@@ -69,4 +72,4 @@ parse_args() {
 parse_args "$@"
 base_validate_args
 base_resolve_derived
-base_run_selected_loads
+base_run_selected_loads --enable-relaxed-auto-qset-config

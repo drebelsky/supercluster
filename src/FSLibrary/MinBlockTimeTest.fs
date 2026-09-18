@@ -186,7 +186,8 @@ let upgradeMixedPregenSorobanLimits
                   max
                       (peer.GetLedgerWriteEntries())
                       (scaleLedgerLimit "ledger write entries" resources.readWriteEntries targetMaxTxSetSize)
-              ledgerMaxTxCount = max (peer.GetLedgerMaxTxCount()) targetMaxTxSetSize
+              // * 2 since they're wrapped in fee bump envelopes
+              ledgerMaxTxCount = max (peer.GetLedgerMaxTxCount()) (targetMaxTxSetSize * 2)
               ledgerMaxTransactionsSizeBytes =
                   max
                       (peer.GetLedgerMaxTransactionsSizeBytes())
